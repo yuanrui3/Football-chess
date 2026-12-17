@@ -1,0 +1,9 @@
+{
+  "engineHash": "eb0ab0924c735871ac2186c6e1f0a1ddb450cdd49533413a795a0650c9a89901",
+  "node": "v24.22.3",
+  "files": {
+    "cost.mjs": "2e9d1e628409ba360e907426c744146fe7e6b2a42cbcfa7b7a2c48086ad014e7",
+    "freeze.json": "e2175ccce6133b8aa9cf39f39480749599630155857481c047448107cea7bc73"
+  },
+  "question": "One hash-selected stock position per available decision group per test match, fresh controller with no planned actions cached. Both evaluated interleaved on the same worker, varying order by hash. Main cost ratio total challenger time / total native time. Verify exact replay of every native decision. CPU is secondary and coarsely quantized on Windows."
+}

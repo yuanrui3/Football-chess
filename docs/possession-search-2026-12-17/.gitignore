@@ -1,0 +1,11 @@
+# The recorded fixture files are preserved in records.json.gz.
+# Restore using node records.mjs restore. The ZIP contains portable/.
+/ablation/
+/challenger/
+/dev/
+/fallback/
+/learn/
+/portable/
+/reference/
+/rep-challenge/
+/timing/

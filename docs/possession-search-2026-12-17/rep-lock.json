@@ -1,0 +1,999 @@
+{
+  "engineHash": "eb0ab0924c735871ac2186c6e1f0a1ddb450cdd49533413a795a0650c9a89901",
+  "node": "v24.22.3",
+  "files": {
+    "challenge.mjs": "15ef06a9b2a3adb99588ab2c79d5e846af1e33fef91b3915e8e6c09f51cd181b",
+    "arena.mjs": "a6843d717a7cd374e12625c8973ee7c66dc44d29fc4f7efac5b942acc4524a24",
+    "design.json": "97a2ed42b23d2ff36575ec1a44224a6428e212a7706da8a2d0dae8ddb880bc96",
+    "reference-lock.json": "8ad880584a3b7772e9670b8ec3b4617e81fd83805459236b236f3b2c9c34ecb9",
+    "development.mjs": "7b8453ed0c260be5981f98ff0df55fd7f317bb525b011c880eb67cd1feff111d",
+    "development.json": "83acab42f5297cd88c176d8b9ea343182bf775fdabf40c7f6aff083c90d53a97",
+    "final.json": "48ac1a1f568126a048b5ddb8f06a742d8ccf1498e7945dded1dbbaaa9731e812",
+    "beta.mjs": "58befc841b170f27077efc648b323e09aade803de8d91c4b1c877bf46e727b34",
+    "runs.mjs": "08e112304504ecb02c0421fe90c1d3a2f42b627c55d401f99b0b97db1f5a24e1",
+    "plays.mjs": "e72cbbddaaab7b2ce280751756ef5725758d929bccd64f4a5e3cbb7d3224178f",
+    "possession.mjs": "5a0698da4ce3572df60117525029f98799a09707745d5fe4f5e6fa1123157c4a",
+    "model.json": "710cb76ac1e1b30e097629f3c80648316b88bbb30181763b8f60b16fa3774c3f",
+    "features.mjs": "8f6f4a60e4b3ebe6330dbcbbfb4fa0b5f656f5528f302d7e5a480a55c7768578",
+    "geometry.mjs": "1690329c77c69c3a0f093fe830a7701fc99cf660a67a211704449af2e5d0bf39",
+    "fit.mjs": "b4351b9358209235da74c73ea466be0e45c2bf45aa712cce9522d983c47a1439",
+    "selfplay.mjs": "f4b0ebb235e5e4298f022a008cb67712fa0f28bb134f2b8672a0382579524132",
+    "selfplay-lock.json": "7051228eedbc47769c3321b3af016e79b6607baf58086276650e56dca67cc140",
+    "rep-opponent.mjs": "bc9acf864318a6ba854a912f0169d0bfed99f3fc619dd2c448a8faafb07cc80e",
+    "rep-design.json": "27a459012b26e3701bbb3192cc4f2868863752ce3b6c147081301c2baaab5994"
+  },
+  "jobs": [
+    {
+      "id": "rep-wide-ndbw",
+      "white": "neutral",
+      "black": "defensive",
+      "opponent": "wide",
+      "side": "black",
+      "kickoff": "white",
+      "seed": 4160408661
+    },
+    {
+      "id": "rep-counter-dabb",
+      "white": "defensive",
+      "black": "aggressive",
+      "opponent": "counter",
+      "side": "black",
+      "kickoff": "black",
+      "seed": 3823606513
+    },
+    {
+      "id": "rep-fixed-dnww",
+      "white": "defensive",
+      "black": "neutral",
+      "opponent": "fixed",
+      "side": "white",
+      "kickoff": "white",
+      "seed": 862394856
+    },
+    {
+      "id": "rep-counter-anwb",
+      "white": "aggressive",
+      "black": "neutral",
+      "opponent": "counter",
+      "side": "white",
+      "kickoff": "black",
+      "seed": 1072498572
+    },
+    {
+      "id": "rep-counter-dnbb",
+      "white": "defensive",
+      "black": "neutral",
+      "opponent": "counter",
+      "side": "black",
+      "kickoff": "black",
+      "seed": 235669433
+    },
+    {
+      "id": "rep-fixed-dawb",
+      "white": "defensive",
+      "black": "aggressive",
+      "opponent": "fixed",
+      "side": "white",
+      "kickoff": "black",
+      "seed": 4002876868
+    },
+    {
+      "id": "rep-fixed-nabb",
+      "white": "neutral",
+      "black": "aggressive",
+      "opponent": "fixed",
+      "side": "black",
+      "kickoff": "black",
+      "seed": 1226684778
+    },
+    {
+      "id": "rep-fixed-aabb",
+      "white": "aggressive",
+      "black": "aggressive",
+      "opponent": "fixed",
+      "side": "black",
+      "kickoff": "black",
+      "seed": 1659965542
+    },
+    {
+      "id": "rep-fixed-nnbb",
+      "white": "neutral",
+      "black": "neutral",
+      "opponent": "fixed",
+      "side": "black",
+      "kickoff": "black",
+      "seed": 2678981063
+    },
+    {
+      "id": "rep-fixed-ndww",
+      "white": "neutral",
+      "black": "defensive",
+      "opponent": "fixed",
+      "side": "white",
+      "kickoff": "white",
+      "seed": 2369854510
+    },
+    {
+      "id": "rep-wide-dabw",
+      "white": "defensive",
+      "black": "aggressive",
+      "opponent": "wide",
+      "side": "black",
+      "kickoff": "white",
+      "seed": 853204148
+    },
+    {
+      "id": "rep-wide-adww",
+      "white": "aggressive",
+      "black": "defensive",
+      "opponent": "wide",
+      "side": "white",
+      "kickoff": "white",
+      "seed": 3470185288
+    },
+    {
+      "id": "rep-counter-adwb",
+      "white": "aggressive",
+      "black": "defensive",
+      "opponent": "counter",
+      "side": "white",
+      "kickoff": "black",
+      "seed": 3761762742
+    },
+    {
+      "id": "rep-counter-ddbb",
+      "white": "defensive",
+      "black": "defensive",
+      "opponent": "counter",
+      "side": "black",
+      "kickoff": "black",
+      "seed": 2274898161
+    },
+    {
+      "id": "rep-wide-nnwb",
+      "white": "neutral",
+      "black": "neutral",
+      "opponent": "wide",
+      "side": "white",
+      "kickoff": "black",
+      "seed": 2239476328
+    },
+    {
+      "id": "rep-counter-anww",
+      "white": "aggressive",
+      "black": "neutral",
+      "opponent": "counter",
+      "side": "white",
+      "kickoff": "white",
+      "seed": 971219598
+    },
+    {
+      "id": "rep-wide-dawb",
+      "white": "defensive",
+      "black": "aggressive",
+      "opponent": "wide",
+      "side": "white",
+      "kickoff": "black",
+      "seed": 2009134704
+    },
+    {
+      "id": "rep-wide-anww",
+      "white": "aggressive",
+      "black": "neutral",
+      "opponent": "wide",
+      "side": "white",
+      "kickoff": "white",
+      "seed": 927456073
+    },
+    {
+      "id": "rep-counter-adbb",
+      "white": "aggressive",
+      "black": "defensive",
+      "opponent": "counter",
+      "side": "black",
+      "kickoff": "black",
+      "seed": 2632056976
+    },
+    {
+      "id": "rep-fixed-dabw",
+      "white": "defensive",
+      "black": "aggressive",
+      "opponent": "fixed",
+      "side": "black",
+      "kickoff": "white",
+      "seed": 1375347159
+    },
+    {
+      "id": "rep-wide-nabb",
+      "white": "neutral",
+      "black": "aggressive",
+      "opponent": "wide",
+      "side": "black",
+      "kickoff": "black",
+      "seed": 2099006532
+    },
+    {
+      "id": "rep-counter-ndww",
+      "white": "neutral",
+      "black": "defensive",
+      "opponent": "counter",
+      "side": "white",
+      "kickoff": "white",
+      "seed": 2543943227
+    },
+    {
+      "id": "rep-wide-adbb",
+      "white": "aggressive",
+      "black": "defensive",
+      "opponent": "wide",
+      "side": "black",
+      "kickoff": "black",
+      "seed": 364763934
+    },
+    {
+      "id": "rep-fixed-nabw",
+      "white": "neutral",
+      "black": "aggressive",
+      "opponent": "fixed",
+      "side": "black",
+      "kickoff": "white",
+      "seed": 3138544874
+    },
+    {
+      "id": "rep-counter-naww",
+      "white": "neutral",
+      "black": "aggressive",
+      "opponent": "counter",
+      "side": "white",
+      "kickoff": "white",
+      "seed": 55334637
+    },
+    {
+      "id": "rep-fixed-nawb",
+      "white": "neutral",
+      "black": "aggressive",
+      "opponent": "fixed",
+      "side": "white",
+      "kickoff": "black",
+      "seed": 3080852548
+    },
+    {
+      "id": "rep-fixed-ndbb",
+      "white": "neutral",
+      "black": "defensive",
+      "opponent": "fixed",
+      "side": "black",
+      "kickoff": "black",
+      "seed": 3052228589
+    },
+    {
+      "id": "rep-wide-nabw",
+      "white": "neutral",
+      "black": "aggressive",
+      "opponent": "wide",
+      "side": "black",
+      "kickoff": "white",
+      "seed": 405360549
+    },
+    {
+      "id": "rep-counter-dawb",
+      "white": "defensive",
+      "black": "aggressive",
+      "opponent": "counter",
+      "side": "white",
+      "kickoff": "black",
+      "seed": 4163559579
+    },
+    {
+      "id": "rep-counter-ndwb",
+      "white": "neutral",
+      "black": "defensive",
+      "opponent": "counter",
+      "side": "white",
+      "kickoff": "black",
+      "seed": 2486662777
+    },
+    {
+      "id": "rep-wide-ndwb",
+      "white": "neutral",
+      "black": "defensive",
+      "opponent": "wide",
+      "side": "white",
+      "kickoff": "black",
+      "seed": 4028633542
+    },
+    {
+      "id": "rep-fixed-ddbw",
+      "white": "defensive",
+      "black": "defensive",
+      "opponent": "fixed",
+      "side": "black",
+      "kickoff": "white",
+      "seed": 3488557040
+    },
+    {
+      "id": "rep-wide-adwb",
+      "white": "aggressive",
+      "black": "defensive",
+      "opponent": "wide",
+      "side": "white",
+      "kickoff": "black",
+      "seed": 1336781989
+    },
+    {
+      "id": "rep-fixed-ddbb",
+      "white": "defensive",
+      "black": "defensive",
+      "opponent": "fixed",
+      "side": "black",
+      "kickoff": "black",
+      "seed": 2200590939
+    },
+    {
+      "id": "rep-fixed-aabw",
+      "white": "aggressive",
+      "black": "aggressive",
+      "opponent": "fixed",
+      "side": "black",
+      "kickoff": "white",
+      "seed": 1310119309
+    },
+    {
+      "id": "rep-wide-aawb",
+      "white": "aggressive",
+      "black": "aggressive",
+      "opponent": "wide",
+      "side": "white",
+      "kickoff": "black",
+      "seed": 739774709
+    },
+    {
+      "id": "rep-counter-aawb",
+      "white": "aggressive",
+      "black": "aggressive",
+      "opponent": "counter",
+      "side": "white",
+      "kickoff": "black",
+      "seed": 3982009206
+    },
+    {
+      "id": "rep-fixed-adwb",
+      "white": "aggressive",
+      "black": "defensive",
+      "opponent": "fixed",
+      "side": "white",
+      "kickoff": "black",
+      "seed": 3259602960
+    },
+    {
+      "id": "rep-fixed-dnbw",
+      "white": "defensive",
+      "black": "neutral",
+      "opponent": "fixed",
+      "side": "black",
+      "kickoff": "white",
+      "seed": 59339055
+    },
+    {
+      "id": "rep-fixed-nnww",
+      "white": "neutral",
+      "black": "neutral",
+      "opponent": "fixed",
+      "side": "white",
+      "kickoff": "white",
+      "seed": 3894265026
+    },
+    {
+      "id": "rep-wide-ndww",
+      "white": "neutral",
+      "black": "defensive",
+      "opponent": "wide",
+      "side": "white",
+      "kickoff": "white",
+      "seed": 2118109570
+    },
+    {
+      "id": "rep-wide-ddbb",
+      "white": "defensive",
+      "black": "defensive",
+      "opponent": "wide",
+      "side": "black",
+      "kickoff": "black",
+      "seed": 4294581937
+    },
+    {
+      "id": "rep-wide-adbw",
+      "white": "aggressive",
+      "black": "defensive",
+      "opponent": "wide",
+      "side": "black",
+      "kickoff": "white",
+      "seed": 856090905
+    },
+    {
+      "id": "rep-wide-daww",
+      "white": "defensive",
+      "black": "aggressive",
+      "opponent": "wide",
+      "side": "white",
+      "kickoff": "white",
+      "seed": 3041513782
+    },
+    {
+      "id": "rep-counter-nnbb",
+      "white": "neutral",
+      "black": "neutral",
+      "opponent": "counter",
+      "side": "black",
+      "kickoff": "black",
+      "seed": 3092919597
+    },
+    {
+      "id": "rep-fixed-ndwb",
+      "white": "neutral",
+      "black": "defensive",
+      "opponent": "fixed",
+      "side": "white",
+      "kickoff": "black",
+      "seed": 3315931089
+    },
+    {
+      "id": "rep-wide-aaww",
+      "white": "aggressive",
+      "black": "aggressive",
+      "opponent": "wide",
+      "side": "white",
+      "kickoff": "white",
+      "seed": 2876089747
+    },
+    {
+      "id": "rep-counter-aabb",
+      "white": "aggressive",
+      "black": "aggressive",
+      "opponent": "counter",
+      "side": "black",
+      "kickoff": "black",
+      "seed": 583873725
+    },
+    {
+      "id": "rep-wide-nnbb",
+      "white": "neutral",
+      "black": "neutral",
+      "opponent": "wide",
+      "side": "black",
+      "kickoff": "black",
+      "seed": 345087035
+    },
+    {
+      "id": "rep-counter-anbw",
+      "white": "aggressive",
+      "black": "neutral",
+      "opponent": "counter",
+      "side": "black",
+      "kickoff": "white",
+      "seed": 392371925
+    },
+    {
+      "id": "rep-wide-ddbw",
+      "white": "defensive",
+      "black": "defensive",
+      "opponent": "wide",
+      "side": "black",
+      "kickoff": "white",
+      "seed": 2643013462
+    },
+    {
+      "id": "rep-fixed-anbb",
+      "white": "aggressive",
+      "black": "neutral",
+      "opponent": "fixed",
+      "side": "black",
+      "kickoff": "black",
+      "seed": 7920187
+    },
+    {
+      "id": "rep-counter-ddwb",
+      "white": "defensive",
+      "black": "defensive",
+      "opponent": "counter",
+      "side": "white",
+      "kickoff": "black",
+      "seed": 1609452562
+    },
+    {
+      "id": "rep-fixed-aawb",
+      "white": "aggressive",
+      "black": "aggressive",
+      "opponent": "fixed",
+      "side": "white",
+      "kickoff": "black",
+      "seed": 4188418681
+    },
+    {
+      "id": "rep-counter-adww",
+      "white": "aggressive",
+      "black": "defensive",
+      "opponent": "counter",
+      "side": "white",
+      "kickoff": "white",
+      "seed": 3598811917
+    },
+    {
+      "id": "rep-wide-naww",
+      "white": "neutral",
+      "black": "aggressive",
+      "opponent": "wide",
+      "side": "white",
+      "kickoff": "white",
+      "seed": 1479755394
+    },
+    {
+      "id": "rep-fixed-naww",
+      "white": "neutral",
+      "black": "aggressive",
+      "opponent": "fixed",
+      "side": "white",
+      "kickoff": "white",
+      "seed": 1305278201
+    },
+    {
+      "id": "rep-counter-nabw",
+      "white": "neutral",
+      "black": "aggressive",
+      "opponent": "counter",
+      "side": "black",
+      "kickoff": "white",
+      "seed": 2921004726
+    },
+    {
+      "id": "rep-fixed-dnwb",
+      "white": "defensive",
+      "black": "neutral",
+      "opponent": "fixed",
+      "side": "white",
+      "kickoff": "black",
+      "seed": 2799869005
+    },
+    {
+      "id": "rep-counter-nnwb",
+      "white": "neutral",
+      "black": "neutral",
+      "opponent": "counter",
+      "side": "white",
+      "kickoff": "black",
+      "seed": 1698024458
+    },
+    {
+      "id": "rep-counter-dnbw",
+      "white": "defensive",
+      "black": "neutral",
+      "opponent": "counter",
+      "side": "black",
+      "kickoff": "white",
+      "seed": 538428631
+    },
+    {
+      "id": "rep-wide-nawb",
+      "white": "neutral",
+      "black": "aggressive",
+      "opponent": "wide",
+      "side": "white",
+      "kickoff": "black",
+      "seed": 878424699
+    },
+    {
+      "id": "rep-counter-nabb",
+      "white": "neutral",
+      "black": "aggressive",
+      "opponent": "counter",
+      "side": "black",
+      "kickoff": "black",
+      "seed": 1787177208
+    },
+    {
+      "id": "rep-counter-aaww",
+      "white": "aggressive",
+      "black": "aggressive",
+      "opponent": "counter",
+      "side": "white",
+      "kickoff": "white",
+      "seed": 3544749019
+    },
+    {
+      "id": "rep-counter-ddbw",
+      "white": "defensive",
+      "black": "defensive",
+      "opponent": "counter",
+      "side": "black",
+      "kickoff": "white",
+      "seed": 1597052854
+    },
+    {
+      "id": "rep-wide-dnwb",
+      "white": "defensive",
+      "black": "neutral",
+      "opponent": "wide",
+      "side": "white",
+      "kickoff": "black",
+      "seed": 3328156398
+    },
+    {
+      "id": "rep-counter-dabw",
+      "white": "defensive",
+      "black": "aggressive",
+      "opponent": "counter",
+      "side": "black",
+      "kickoff": "white",
+      "seed": 3604121576
+    },
+    {
+      "id": "rep-fixed-nnbw",
+      "white": "neutral",
+      "black": "neutral",
+      "opponent": "fixed",
+      "side": "black",
+      "kickoff": "white",
+      "seed": 2852084291
+    },
+    {
+      "id": "rep-fixed-dnbb",
+      "white": "defensive",
+      "black": "neutral",
+      "opponent": "fixed",
+      "side": "black",
+      "kickoff": "black",
+      "seed": 2635593118
+    },
+    {
+      "id": "rep-fixed-nnwb",
+      "white": "neutral",
+      "black": "neutral",
+      "opponent": "fixed",
+      "side": "white",
+      "kickoff": "black",
+      "seed": 288339069
+    },
+    {
+      "id": "rep-wide-dnww",
+      "white": "defensive",
+      "black": "neutral",
+      "opponent": "wide",
+      "side": "white",
+      "kickoff": "white",
+      "seed": 3130422663
+    },
+    {
+      "id": "rep-wide-dnbb",
+      "white": "defensive",
+      "black": "neutral",
+      "opponent": "wide",
+      "side": "black",
+      "kickoff": "black",
+      "seed": 1893319540
+    },
+    {
+      "id": "rep-counter-nawb",
+      "white": "neutral",
+      "black": "aggressive",
+      "opponent": "counter",
+      "side": "white",
+      "kickoff": "black",
+      "seed": 1734154573
+    },
+    {
+      "id": "rep-fixed-adww",
+      "white": "aggressive",
+      "black": "defensive",
+      "opponent": "fixed",
+      "side": "white",
+      "kickoff": "white",
+      "seed": 168984711
+    },
+    {
+      "id": "rep-counter-ndbw",
+      "white": "neutral",
+      "black": "defensive",
+      "opponent": "counter",
+      "side": "black",
+      "kickoff": "white",
+      "seed": 113636838
+    },
+    {
+      "id": "rep-wide-nnww",
+      "white": "neutral",
+      "black": "neutral",
+      "opponent": "wide",
+      "side": "white",
+      "kickoff": "white",
+      "seed": 2625659162
+    },
+    {
+      "id": "rep-fixed-ndbw",
+      "white": "neutral",
+      "black": "defensive",
+      "opponent": "fixed",
+      "side": "black",
+      "kickoff": "white",
+      "seed": 559314425
+    },
+    {
+      "id": "rep-wide-aabb",
+      "white": "aggressive",
+      "black": "aggressive",
+      "opponent": "wide",
+      "side": "black",
+      "kickoff": "black",
+      "seed": 2164751812
+    },
+    {
+      "id": "rep-fixed-dabb",
+      "white": "defensive",
+      "black": "aggressive",
+      "opponent": "fixed",
+      "side": "black",
+      "kickoff": "black",
+      "seed": 2711548622
+    },
+    {
+      "id": "rep-counter-dnwb",
+      "white": "defensive",
+      "black": "neutral",
+      "opponent": "counter",
+      "side": "white",
+      "kickoff": "black",
+      "seed": 4258662341
+    },
+    {
+      "id": "rep-counter-nnbw",
+      "white": "neutral",
+      "black": "neutral",
+      "opponent": "counter",
+      "side": "black",
+      "kickoff": "white",
+      "seed": 3252770364
+    },
+    {
+      "id": "rep-fixed-anww",
+      "white": "aggressive",
+      "black": "neutral",
+      "opponent": "fixed",
+      "side": "white",
+      "kickoff": "white",
+      "seed": 3397714227
+    },
+    {
+      "id": "rep-counter-anbb",
+      "white": "aggressive",
+      "black": "neutral",
+      "opponent": "counter",
+      "side": "black",
+      "kickoff": "black",
+      "seed": 974278493
+    },
+    {
+      "id": "rep-counter-nnww",
+      "white": "neutral",
+      "black": "neutral",
+      "opponent": "counter",
+      "side": "white",
+      "kickoff": "white",
+      "seed": 2001515602
+    },
+    {
+      "id": "rep-wide-ndbb",
+      "white": "neutral",
+      "black": "defensive",
+      "opponent": "wide",
+      "side": "black",
+      "kickoff": "black",
+      "seed": 2603751752
+    },
+    {
+      "id": "rep-wide-dabb",
+      "white": "defensive",
+      "black": "aggressive",
+      "opponent": "wide",
+      "side": "black",
+      "kickoff": "black",
+      "seed": 1864878180
+    },
+    {
+      "id": "rep-fixed-adbb",
+      "white": "aggressive",
+      "black": "defensive",
+      "opponent": "fixed",
+      "side": "black",
+      "kickoff": "black",
+      "seed": 2170098023
+    },
+    {
+      "id": "rep-fixed-ddww",
+      "white": "defensive",
+      "black": "defensive",
+      "opponent": "fixed",
+      "side": "white",
+      "kickoff": "white",
+      "seed": 1344608347
+    },
+    {
+      "id": "rep-wide-anbw",
+      "white": "aggressive",
+      "black": "neutral",
+      "opponent": "wide",
+      "side": "black",
+      "kickoff": "white",
+      "seed": 2746426744
+    },
+    {
+      "id": "rep-wide-anbb",
+      "white": "aggressive",
+      "black": "neutral",
+      "opponent": "wide",
+      "side": "black",
+      "kickoff": "black",
+      "seed": 3230003539
+    },
+    {
+      "id": "rep-wide-ddwb",
+      "white": "defensive",
+      "black": "defensive",
+      "opponent": "wide",
+      "side": "white",
+      "kickoff": "black",
+      "seed": 1151242722
+    },
+    {
+      "id": "rep-wide-aabw",
+      "white": "aggressive",
+      "black": "aggressive",
+      "opponent": "wide",
+      "side": "black",
+      "kickoff": "white",
+      "seed": 416618741
+    },
+    {
+      "id": "rep-counter-daww",
+      "white": "defensive",
+      "black": "aggressive",
+      "opponent": "counter",
+      "side": "white",
+      "kickoff": "white",
+      "seed": 3667835317
+    },
+    {
+      "id": "rep-wide-dnbw",
+      "white": "defensive",
+      "black": "neutral",
+      "opponent": "wide",
+      "side": "black",
+      "kickoff": "white",
+      "seed": 294082006
+    },
+    {
+      "id": "rep-counter-dnww",
+      "white": "defensive",
+      "black": "neutral",
+      "opponent": "counter",
+      "side": "white",
+      "kickoff": "white",
+      "seed": 4259477797
+    },
+    {
+      "id": "rep-fixed-anwb",
+      "white": "aggressive",
+      "black": "neutral",
+      "opponent": "fixed",
+      "side": "white",
+      "kickoff": "black",
+      "seed": 956700848
+    },
+    {
+      "id": "rep-fixed-ddwb",
+      "white": "defensive",
+      "black": "defensive",
+      "opponent": "fixed",
+      "side": "white",
+      "kickoff": "black",
+      "seed": 2137182651
+    },
+    {
+      "id": "rep-wide-nnbw",
+      "white": "neutral",
+      "black": "neutral",
+      "opponent": "wide",
+      "side": "black",
+      "kickoff": "white",
+      "seed": 2873811409
+    },
+    {
+      "id": "rep-counter-aabw",
+      "white": "aggressive",
+      "black": "aggressive",
+      "opponent": "counter",
+      "side": "black",
+      "kickoff": "white",
+      "seed": 2297715085
+    },
+    {
+      "id": "rep-fixed-daww",
+      "white": "defensive",
+      "black": "aggressive",
+      "opponent": "fixed",
+      "side": "white",
+      "kickoff": "white",
+      "seed": 2358903782
+    },
+    {
+      "id": "rep-wide-anwb",
+      "white": "aggressive",
+      "black": "neutral",
+      "opponent": "wide",
+      "side": "white",
+      "kickoff": "black",
+      "seed": 2712109467
+    },
+    {
+      "id": "rep-counter-ndbb",
+      "white": "neutral",
+      "black": "defensive",
+      "opponent": "counter",
+      "side": "black",
+      "kickoff": "black",
+      "seed": 2908256679
+    },
+    {
+      "id": "rep-counter-ddww",
+      "white": "defensive",
+      "black": "defensive",
+      "opponent": "counter",
+      "side": "white",
+      "kickoff": "white",
+      "seed": 3463225847
+    },
+    {
+      "id": "rep-fixed-anbw",
+      "white": "aggressive",
+      "black": "neutral",
+      "opponent": "fixed",
+      "side": "black",
+      "kickoff": "white",
+      "seed": 487902066
+    },
+    {
+      "id": "rep-counter-adbw",
+      "white": "aggressive",
+      "black": "defensive",
+      "opponent": "counter",
+      "side": "black",
+      "kickoff": "white",
+      "seed": 4149525041
+    },
+    {
+      "id": "rep-wide-ddww",
+      "white": "defensive",
+      "black": "defensive",
+      "opponent": "wide",
+      "side": "white",
+      "kickoff": "white",
+      "seed": 753502264
+    },
+    {
+      "id": "rep-fixed-adbw",
+      "white": "aggressive",
+      "black": "defensive",
+      "opponent": "fixed",
+      "side": "black",
+      "kickoff": "white",
+      "seed": 1278774438
+    },
+    {
+      "id": "rep-fixed-aaww",
+      "white": "aggressive",
+      "black": "aggressive",
+      "opponent": "fixed",
+      "side": "white",
+      "kickoff": "white",
+      "seed": 3486183095
+    }
+  ]
+}

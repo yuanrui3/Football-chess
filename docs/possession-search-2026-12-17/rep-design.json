@@ -1,0 +1,9 @@
+{
+  "question": "Does the frozen candidate transfer to opponents outside the primary test? Additional 108 pairs. No exclusions, no tuning. Same 120 + pending keeper. Per-fixture common chance seed, controller draws and formations. Independently generated seeds, role and kickoff balanced in each of nine formation pairs.",
+  "opponents": {
+    "fixed": "Full 1400 with no selection variety",
+    "wide": "Tactical 350 beam 15/5/4/2. Wider root and response, shallower search at a Fast budget.",
+    "counter": "Mirror of the selected challenger with a targeted defense. When no tackle is offered, deny through-balls to an onside knight if possible. Same algorithm against both focal players."
+  },
+  "metric": "Paired post-keeper net xG, all draws and losses, opponent-stratified resampling 20000 times. Same gate as primary, compute is actual charged total match decision time on same workers randomizing order within pair. Stress-test evidence with new opponents, not an external replication."
+}

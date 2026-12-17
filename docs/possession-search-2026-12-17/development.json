@@ -1,0 +1,1321 @@
+{
+  "note": "Development only. Equal weight per opponent. All three policies share Fast fallbacks vs Fast and Casual fallbacks vs Casual. Select once, deploy the selected planner with the Fast fallback against all evaluation opponents.",
+  "fast": {
+    "byMode": {
+      "beta": {
+        "net": {
+          "n": 24,
+          "mean": 0.2739057654290222,
+          "se": 0.09719423482746395
+        },
+        "attack": 0.37419027623664786,
+        "defense": 0.10028451080762583
+      },
+      "geometry": {
+        "net": {
+          "n": 24,
+          "mean": 0.294786419763918,
+          "se": 0.1071516873262392
+        },
+        "attack": 0.41580968446674565,
+        "defense": 0.12102326470282763
+      },
+      "possession": {
+        "net": {
+          "n": 24,
+          "mean": 0.3988687828102096,
+          "se": 0.09915309701103454
+        },
+        "attack": 0.5478334953717402,
+        "defense": 0.14896471256153063
+      }
+    },
+    "modelEffect": {
+      "n": 24,
+      "mean": 0.10408236304629165,
+      "se": 0.12453289393522504
+    },
+    "replyVsBeta": {
+      "n": 24,
+      "mean": 0.020880654334895974,
+      "se": 0.09084633539582176
+    },
+    "boards": [
+      {
+        "job": {
+          "id": "train-fast-ndww",
+          "white": "neutral",
+          "black": "defensive",
+          "opponent": "fast",
+          "side": "white",
+          "kickoff": "white",
+          "seed": 453679780
+        },
+        "beta": {
+          "for": 0.49429850668362946,
+          "against": 0,
+          "net": 0.49429850668362946,
+          "goal": 0
+        },
+        "geometry": {
+          "for": 1.4724099183138493,
+          "against": 0.09510102644753113,
+          "net": 1.377308891866318,
+          "goal": 2
+        },
+        "possession": {
+          "for": 0,
+          "against": 0,
+          "net": 0,
+          "goal": 0
+        }
+      },
+      {
+        "job": {
+          "id": "train-fast-ddbb",
+          "white": "defensive",
+          "black": "defensive",
+          "opponent": "fast",
+          "side": "black",
+          "kickoff": "black",
+          "seed": 3024659718
+        },
+        "beta": {
+          "for": 0.587514056863481,
+          "against": 0,
+          "net": 0.587514056863481,
+          "goal": 1
+        },
+        "geometry": {
+          "for": 0.8,
+          "against": 0.1514790389424829,
+          "net": 0.6485209610575171,
+          "goal": 1
+        },
+        "possession": {
+          "for": 0,
+          "against": 0,
+          "net": 0,
+          "goal": 0
+        }
+      },
+      {
+        "job": {
+          "id": "train-fast-ddww",
+          "white": "defensive",
+          "black": "defensive",
+          "opponent": "fast",
+          "side": "white",
+          "kickoff": "white",
+          "seed": 3784283692
+        },
+        "beta": {
+          "for": 0,
+          "against": 0.23778032154705675,
+          "net": -0.23778032154705675,
+          "goal": 0
+        },
+        "geometry": {
+          "for": 0,
+          "against": 0.047328641539760775,
+          "net": -0.047328641539760775,
+          "goal": 0
+        },
+        "possession": {
+          "for": 0.8946077397130692,
+          "against": 0,
+          "net": 0.8946077397130692,
+          "goal": 1
+        }
+      },
+      {
+        "job": {
+          "id": "train-fast-nnbb",
+          "white": "neutral",
+          "black": "neutral",
+          "opponent": "fast",
+          "side": "black",
+          "kickoff": "black",
+          "seed": 2064710454
+        },
+        "beta": {
+          "for": 0.7433591318985334,
+          "against": 0.18893770854414615,
+          "net": 0.5544214233543873,
+          "goal": 0
+        },
+        "geometry": {
+          "for": 0,
+          "against": 0,
+          "net": 0,
+          "goal": 0
+        },
+        "possession": {
+          "for": 0,
+          "against": 0.3785816340339055,
+          "net": -0.3785816340339055,
+          "goal": 0
+        }
+      },
+      {
+        "job": {
+          "id": "train-fast-anbw",
+          "white": "aggressive",
+          "black": "neutral",
+          "opponent": "fast",
+          "side": "black",
+          "kickoff": "white",
+          "seed": 857098677
+        },
+        "beta": {
+          "for": 0,
+          "against": 0.19867626143979725,
+          "net": -0.19867626143979725,
+          "goal": 0
+        },
+        "geometry": {
+          "for": 0,
+          "against": 0.10633163403390551,
+          "net": -0.10633163403390551,
+          "goal": 0
+        },
+        "possession": {
+          "for": 0,
+          "against": 0.10633163403390551,
+          "net": -0.10633163403390551,
+          "goal": 0
+        }
+      },
+      {
+        "job": {
+          "id": "train-fast-ndbb",
+          "white": "neutral",
+          "black": "defensive",
+          "opponent": "fast",
+          "side": "black",
+          "kickoff": "black",
+          "seed": 909373197
+        },
+        "beta": {
+          "for": 0,
+          "against": 0,
+          "net": 0,
+          "goal": 0
+        },
+        "geometry": {
+          "for": 0,
+          "against": 0.17414820791058727,
+          "net": -0.17414820791058727,
+          "goal": -1
+        },
+        "possession": {
+          "for": 0,
+          "against": 0.28456706261956977,
+          "net": -0.28456706261956977,
+          "goal": 0
+        }
+      },
+      {
+        "job": {
+          "id": "train-fast-aaww",
+          "white": "aggressive",
+          "black": "aggressive",
+          "opponent": "fast",
+          "side": "white",
+          "kickoff": "white",
+          "seed": 2043076773
+        },
+        "beta": {
+          "for": 0.8946077397130692,
+          "against": 0.10633163403390555,
+          "net": 0.7882761056791636,
+          "goal": 1
+        },
+        "geometry": {
+          "for": 0.8946077397130692,
+          "against": 0.10219221930157861,
+          "net": 0.7924155204114905,
+          "goal": 1
+        },
+        "possession": {
+          "for": 0.8946077397130692,
+          "against": 0,
+          "net": 0.8946077397130692,
+          "goal": 1
+        }
+      },
+      {
+        "job": {
+          "id": "train-fast-adww",
+          "white": "aggressive",
+          "black": "defensive",
+          "opponent": "fast",
+          "side": "white",
+          "kickoff": "white",
+          "seed": 3396300449
+        },
+        "beta": {
+          "for": 0.98,
+          "against": 0.19925623265246212,
+          "net": 0.7807437673475379,
+          "goal": 0
+        },
+        "geometry": {
+          "for": 0,
+          "against": 0.0616001657271679,
+          "net": -0.0616001657271679,
+          "goal": 0
+        },
+        "possession": {
+          "for": 1.29241303041595,
+          "against": 0.10633163403390555,
+          "net": 1.1860813963820445,
+          "goal": 1
+        }
+      },
+      {
+        "job": {
+          "id": "train-fast-adbb",
+          "white": "aggressive",
+          "black": "defensive",
+          "opponent": "fast",
+          "side": "black",
+          "kickoff": "black",
+          "seed": 2314941765
+        },
+        "beta": {
+          "for": 0.08341681334159286,
+          "against": 0,
+          "net": 0.08341681334159286,
+          "goal": 0
+        },
+        "geometry": {
+          "for": 0,
+          "against": 0,
+          "net": 0,
+          "goal": 0
+        },
+        "possession": {
+          "for": 0.8,
+          "against": 0,
+          "net": 0.8,
+          "goal": 1
+        }
+      },
+      {
+        "job": {
+          "id": "train-fast-nnwb",
+          "white": "neutral",
+          "black": "neutral",
+          "opponent": "fast",
+          "side": "white",
+          "kickoff": "black",
+          "seed": 1560399898
+        },
+        "beta": {
+          "for": 1.7892154794261383,
+          "against": 0.10633163403390555,
+          "net": 1.6828838453922328,
+          "goal": 1
+        },
+        "geometry": {
+          "for": 1.5176314101357944,
+          "against": 0.15882290322546924,
+          "net": 1.358808506910325,
+          "goal": 1
+        },
+        "possession": {
+          "for": 0.8,
+          "against": 0.060240056674710045,
+          "net": 0.73975994332529,
+          "goal": 1
+        }
+      },
+      {
+        "job": {
+          "id": "train-fast-naww",
+          "white": "neutral",
+          "black": "aggressive",
+          "opponent": "fast",
+          "side": "white",
+          "kickoff": "white",
+          "seed": 2330551769
+        },
+        "beta": {
+          "for": 0,
+          "against": 0.10219221930157861,
+          "net": -0.10219221930157861,
+          "goal": 0
+        },
+        "geometry": {
+          "for": 0,
+          "against": 0,
+          "net": 0,
+          "goal": 0
+        },
+        "possession": {
+          "for": 0.8946077397130692,
+          "against": 0.17410953554125588,
+          "net": 0.7204982041718133,
+          "goal": 1
+        }
+      },
+      {
+        "job": {
+          "id": "train-fast-dabw",
+          "white": "defensive",
+          "black": "aggressive",
+          "opponent": "fast",
+          "side": "black",
+          "kickoff": "white",
+          "seed": 3643705624
+        },
+        "beta": {
+          "for": 0,
+          "against": 0.17414820791058727,
+          "net": -0.17414820791058727,
+          "goal": -1
+        },
+        "geometry": {
+          "for": 0,
+          "against": 0.3849733676867585,
+          "net": -0.3849733676867585,
+          "goal": -1
+        },
+        "possession": {
+          "for": 0,
+          "against": 0.3849733676867585,
+          "net": -0.3849733676867585,
+          "goal": -1
+        }
+      },
+      {
+        "job": {
+          "id": "train-fast-aabw",
+          "white": "aggressive",
+          "black": "aggressive",
+          "opponent": "fast",
+          "side": "black",
+          "kickoff": "white",
+          "seed": 1326927733
+        },
+        "beta": {
+          "for": 0.7433591318985334,
+          "against": 0.095101026447531,
+          "net": 0.6482581054510024,
+          "goal": 1
+        },
+        "geometry": {
+          "for": 0.8946077397130694,
+          "against": 0.095101026447531,
+          "net": 0.7995067132655383,
+          "goal": 1
+        },
+        "possession": {
+          "for": 0.8946077397130694,
+          "against": 0.095101026447531,
+          "net": 0.7995067132655383,
+          "goal": 1
+        }
+      },
+      {
+        "job": {
+          "id": "train-fast-nabb",
+          "white": "neutral",
+          "black": "aggressive",
+          "opponent": "fast",
+          "side": "black",
+          "kickoff": "black",
+          "seed": 2347191696
+        },
+        "beta": {
+          "for": 0,
+          "against": 0.1514790389424829,
+          "net": -0.1514790389424829,
+          "goal": 0
+        },
+        "geometry": {
+          "for": 0.8946077397130694,
+          "against": 0,
+          "net": 0.8946077397130694,
+          "goal": 0
+        },
+        "possession": {
+          "for": 0.8946077397130694,
+          "against": 0,
+          "net": 0.8946077397130694,
+          "goal": 1
+        }
+      },
+      {
+        "job": {
+          "id": "train-fast-nnww",
+          "white": "neutral",
+          "black": "neutral",
+          "opponent": "fast",
+          "side": "white",
+          "kickoff": "white",
+          "seed": 4099899420
+        },
+        "beta": {
+          "for": 0,
+          "against": 0.10633163403390555,
+          "net": -0.10633163403390555,
+          "goal": 0
+        },
+        "geometry": {
+          "for": 0.3177844160541824,
+          "against": 0.16637500000000005,
+          "net": 0.15140941605418234,
+          "goal": 0
+        },
+        "possession": {
+          "for": 1.0534306429385387,
+          "against": 0.19716437715678167,
+          "net": 0.856266265781757,
+          "goal": 1
+        }
+      },
+      {
+        "job": {
+          "id": "train-fast-nabw",
+          "white": "neutral",
+          "black": "aggressive",
+          "opponent": "fast",
+          "side": "black",
+          "kickoff": "white",
+          "seed": 3752738026
+        },
+        "beta": {
+          "for": 0.8,
+          "against": 0.3486994208223096,
+          "net": 0.45130057917769045,
+          "goal": 0
+        },
+        "geometry": {
+          "for": 0.16279582181824076,
+          "against": 0.3578120249723115,
+          "net": -0.19501620315407076,
+          "goal": 1
+        },
+        "possession": {
+          "for": 0.7433591318985334,
+          "against": 0.32419657197313023,
+          "net": 0.4191625599254032,
+          "goal": 0
+        }
+      },
+      {
+        "job": {
+          "id": "train-fast-dnbw",
+          "white": "defensive",
+          "black": "neutral",
+          "opponent": "fast",
+          "side": "black",
+          "kickoff": "white",
+          "seed": 1369286121
+        },
+        "beta": {
+          "for": 0,
+          "against": 0.07180716994043412,
+          "net": -0.07180716994043412,
+          "goal": 0
+        },
+        "geometry": {
+          "for": 0,
+          "against": 0.2014326604814366,
+          "net": -0.2014326604814366,
+          "goal": 0
+        },
+        "possession": {
+          "for": 0.7433591318985334,
+          "against": 0.20340916510836754,
+          "net": 0.5399499667901659,
+          "goal": 1
+        }
+      },
+      {
+        "job": {
+          "id": "train-fast-anwb",
+          "white": "aggressive",
+          "black": "neutral",
+          "opponent": "fast",
+          "side": "white",
+          "kickoff": "black",
+          "seed": 2092849059
+        },
+        "beta": {
+          "for": 0.8946077397130692,
+          "against": 0.10633163403390555,
+          "net": 0.7882761056791636,
+          "goal": 1
+        },
+        "geometry": {
+          "for": 0.8946077397130692,
+          "against": 0.2102197293332166,
+          "net": 0.6843880103798525,
+          "goal": 0
+        },
+        "possession": {
+          "for": 0.9556849894077986,
+          "against": 0.10633163403390555,
+          "net": 0.849353355373893,
+          "goal": 1
+        }
+      },
+      {
+        "job": {
+          "id": "train-fast-dnbb",
+          "white": "defensive",
+          "black": "neutral",
+          "opponent": "fast",
+          "side": "black",
+          "kickoff": "black",
+          "seed": 3248242382
+        },
+        "beta": {
+          "for": 0,
+          "against": 0,
+          "net": 0,
+          "goal": 0
+        },
+        "geometry": {
+          "for": 0.49241303041594997,
+          "against": 0.10633163403390551,
+          "net": 0.3860813963820445,
+          "goal": 0
+        },
+        "possession": {
+          "for": 0,
+          "against": 0.10633163403390551,
+          "net": -0.10633163403390551,
+          "goal": 0
+        }
+      },
+      {
+        "job": {
+          "id": "train-fast-nawb",
+          "white": "neutral",
+          "black": "aggressive",
+          "opponent": "fast",
+          "side": "white",
+          "kickoff": "black",
+          "seed": 1437574453
+        },
+        "beta": {
+          "for": 0,
+          "against": 0.10709248166510602,
+          "net": -0.10709248166510602,
+          "goal": 0
+        },
+        "geometry": {
+          "for": 0.7433591318985334,
+          "against": 0.10709248166510602,
+          "net": 0.6362666502334274,
+          "goal": 1
+        },
+        "possession": {
+          "for": 0.7433591318985334,
+          "against": 0.10709248166510602,
+          "net": 0.6362666502334274,
+          "goal": 1
+        }
+      },
+      {
+        "job": {
+          "id": "train-fast-anbb",
+          "white": "aggressive",
+          "black": "neutral",
+          "opponent": "fast",
+          "side": "black",
+          "kickoff": "black",
+          "seed": 2867499952
+        },
+        "beta": {
+          "for": 0.22682889824296865,
+          "against": 0,
+          "net": 0.22682889824296865,
+          "goal": 0
+        },
+        "geometry": {
+          "for": 0,
+          "against": 0.17414820791058727,
+          "net": -0.17414820791058727,
+          "goal": 0
+        },
+        "possession": {
+          "for": 0.7433591318985334,
+          "against": 0.3025,
+          "net": 0.44085913189853343,
+          "goal": 0
+        }
+      },
+      {
+        "job": {
+          "id": "train-fast-ndwb",
+          "white": "neutral",
+          "black": "defensive",
+          "opponent": "fast",
+          "side": "white",
+          "kickoff": "black",
+          "seed": 3078450448
+        },
+        "beta": {
+          "for": 0,
+          "against": 0.10633163403390555,
+          "net": -0.10633163403390555,
+          "goal": 0
+        },
+        "geometry": {
+          "for": 0,
+          "against": 0.2040683832085272,
+          "net": -0.2040683832085272,
+          "goal": 0
+        },
+        "possession": {
+          "for": 0,
+          "against": 0.2040683832085272,
+          "net": -0.2040683832085272,
+          "goal": 0
+        }
+      },
+      {
+        "job": {
+          "id": "train-fast-dnwb",
+          "white": "defensive",
+          "black": "neutral",
+          "opponent": "fast",
+          "side": "white",
+          "kickoff": "black",
+          "seed": 4014216843
+        },
+        "beta": {
+          "for": 0,
+          "against": 0,
+          "net": 0,
+          "goal": 0
+        },
+        "geometry": {
+          "for": 0,
+          "against": 0,
+          "net": 0,
+          "goal": 0
+        },
+        "possession": {
+          "for": 0,
+          "against": 0,
+          "net": 0,
+          "goal": 0
+        }
+      },
+      {
+        "job": {
+          "id": "train-fast-anww",
+          "white": "aggressive",
+          "black": "neutral",
+          "opponent": "fast",
+          "side": "white",
+          "kickoff": "white",
+          "seed": 2100199155
+        },
+        "beta": {
+          "for": 0.7433591318985334,
+          "against": 0,
+          "net": 0.7433591318985334,
+          "goal": 1
+        },
+        "geometry": {
+          "for": 0.8946077397130692,
+          "against": 0,
+          "net": 0.8946077397130692,
+          "goal": 1
+        },
+        "possession": {
+          "for": 0.8,
+          "against": 0.43382290322546935,
+          "net": 0.3661770967745307,
+          "goal": 0
+        }
+      }
+    ]
+  },
+  "casual": {
+    "byMode": {
+      "beta": {
+        "net": {
+          "n": 18,
+          "mean": 0.4638895090350555,
+          "se": 0.17870640798571166
+        },
+        "attack": 0.5704318728012474,
+        "defense": 0.10654236376619199
+      },
+      "geometry": {
+        "net": {
+          "n": 18,
+          "mean": 0.4636134282238783,
+          "se": 0.1376618084360136
+        },
+        "attack": 0.5425134166070892,
+        "defense": 0.07889998838321075
+      },
+      "possession": {
+        "net": {
+          "n": 18,
+          "mean": 0.4366579005065642,
+          "se": 0.14338904002909952
+        },
+        "attack": 0.620700230341757,
+        "defense": 0.18404232983519267
+      }
+    },
+    "modelEffect": {
+      "n": 18,
+      "mean": -0.026955527717314035,
+      "se": 0.13465832887201473
+    },
+    "replyVsBeta": {
+      "n": 18,
+      "mean": -0.0002760808111771435,
+      "se": 0.19056186854339666
+    },
+    "boards": [
+      {
+        "job": {
+          "id": "train-casual-dnwb",
+          "white": "defensive",
+          "black": "neutral",
+          "opponent": "casual",
+          "side": "white",
+          "kickoff": "black",
+          "seed": 1181912612
+        },
+        "beta": {
+          "for": 0,
+          "against": 0,
+          "net": 0,
+          "goal": 0
+        },
+        "geometry": {
+          "for": 0,
+          "against": 0,
+          "net": 0,
+          "goal": 0
+        },
+        "possession": {
+          "for": 0,
+          "against": 0,
+          "net": 0,
+          "goal": 0
+        }
+      },
+      {
+        "job": {
+          "id": "train-casual-anwb",
+          "white": "aggressive",
+          "black": "neutral",
+          "opponent": "casual",
+          "side": "white",
+          "kickoff": "black",
+          "seed": 1924044295
+        },
+        "beta": {
+          "for": 0,
+          "against": 0,
+          "net": 0,
+          "goal": 0
+        },
+        "geometry": {
+          "for": 0,
+          "against": 0.07180716994043422,
+          "net": -0.07180716994043422,
+          "goal": 0
+        },
+        "possession": {
+          "for": 0,
+          "against": 0.07180716994043422,
+          "net": -0.07180716994043422,
+          "goal": 0
+        }
+      },
+      {
+        "job": {
+          "id": "train-casual-anww",
+          "white": "aggressive",
+          "black": "neutral",
+          "opponent": "casual",
+          "side": "white",
+          "kickoff": "white",
+          "seed": 2928740448
+        },
+        "beta": {
+          "for": 0,
+          "against": 0.8,
+          "net": -0.8,
+          "goal": -1
+        },
+        "geometry": {
+          "for": 0,
+          "against": 0.15882290322546924,
+          "net": -0.15882290322546924,
+          "goal": 0
+        },
+        "possession": {
+          "for": 0.7433591318985334,
+          "against": 0.49500000000000005,
+          "net": 0.24835913189853337,
+          "goal": 0
+        }
+      },
+      {
+        "job": {
+          "id": "train-casual-ndbb",
+          "white": "neutral",
+          "black": "defensive",
+          "opponent": "casual",
+          "side": "black",
+          "kickoff": "black",
+          "seed": 2372012597
+        },
+        "beta": {
+          "for": 0.8946077397130694,
+          "against": 0,
+          "net": 0.8946077397130694,
+          "goal": 1
+        },
+        "geometry": {
+          "for": 0.691669263068412,
+          "against": 0.07180716994043412,
+          "net": 0.6198620931279779,
+          "goal": 1
+        },
+        "possession": {
+          "for": 0.8946077397130694,
+          "against": 0,
+          "net": 0.8946077397130694,
+          "goal": 1
+        }
+      },
+      {
+        "job": {
+          "id": "train-casual-aabb",
+          "white": "aggressive",
+          "black": "aggressive",
+          "opponent": "casual",
+          "side": "black",
+          "kickoff": "black",
+          "seed": 3814165177
+        },
+        "beta": {
+          "for": 1.637966871611603,
+          "against": 0,
+          "net": 1.637966871611603,
+          "goal": 1
+        },
+        "geometry": {
+          "for": 0.7433591318985334,
+          "against": 0,
+          "net": 0.7433591318985334,
+          "goal": 0
+        },
+        "possession": {
+          "for": 0,
+          "against": 0.363,
+          "net": -0.363,
+          "goal": -1
+        }
+      },
+      {
+        "job": {
+          "id": "train-casual-ndww",
+          "white": "neutral",
+          "black": "defensive",
+          "opponent": "casual",
+          "side": "white",
+          "kickoff": "white",
+          "seed": 1200268166
+        },
+        "beta": {
+          "for": 0,
+          "against": 0,
+          "net": 0,
+          "goal": 0
+        },
+        "geometry": {
+          "for": 0.9910769073674615,
+          "against": 0,
+          "net": 0.9910769073674615,
+          "goal": 1
+        },
+        "possession": {
+          "for": 0.9848260608318999,
+          "against": 0,
+          "net": 0.9848260608318999,
+          "goal": 1
+        }
+      },
+      {
+        "job": {
+          "id": "train-casual-ddww",
+          "white": "defensive",
+          "black": "defensive",
+          "opponent": "casual",
+          "side": "white",
+          "kickoff": "white",
+          "seed": 2454934045
+        },
+        "beta": {
+          "for": 1.4867182637970668,
+          "against": 0.17414820791058733,
+          "net": 1.3125700558864795,
+          "goal": 1
+        },
+        "geometry": {
+          "for": 0,
+          "against": 0,
+          "net": 0,
+          "goal": 0
+        },
+        "possession": {
+          "for": 0.7433591318985334,
+          "against": 0,
+          "net": 0.7433591318985334,
+          "goal": 1
+        }
+      },
+      {
+        "job": {
+          "id": "train-casual-dabw",
+          "white": "defensive",
+          "black": "aggressive",
+          "opponent": "casual",
+          "side": "black",
+          "kickoff": "white",
+          "seed": 3938229708
+        },
+        "beta": {
+          "for": 0,
+          "against": 0,
+          "net": 0,
+          "goal": 0
+        },
+        "geometry": {
+          "for": 1.7892154794261388,
+          "against": 0.07180716994043412,
+          "net": 1.7174083094857047,
+          "goal": 1
+        },
+        "possession": {
+          "for": 0.8,
+          "against": 0,
+          "net": 0.8,
+          "goal": 0
+        }
+      },
+      {
+        "job": {
+          "id": "train-casual-nawb",
+          "white": "neutral",
+          "black": "aggressive",
+          "opponent": "casual",
+          "side": "white",
+          "kickoff": "black",
+          "seed": 3033219878
+        },
+        "beta": {
+          "for": 0.8946077397130692,
+          "against": 0.07180716994043422,
+          "net": 0.8228005697726349,
+          "goal": 1
+        },
+        "geometry": {
+          "for": 0.8946077397130692,
+          "against": 0.07180716994043422,
+          "net": 0.8228005697726349,
+          "goal": 1
+        },
+        "possession": {
+          "for": 0.07180716994043412,
+          "against": 0.07180716994043422,
+          "net": -9.71445146547012e-17,
+          "goal": 0
+        }
+      },
+      {
+        "job": {
+          "id": "train-casual-dnbw",
+          "white": "defensive",
+          "black": "neutral",
+          "opponent": "casual",
+          "side": "black",
+          "kickoff": "white",
+          "seed": 2269251189
+        },
+        "beta": {
+          "for": 1.7892154794261388,
+          "against": 0,
+          "net": 1.7892154794261388,
+          "goal": 2
+        },
+        "geometry": {
+          "for": 0.8062508465355616,
+          "against": 0,
+          "net": 0.8062508465355616,
+          "goal": 1
+        },
+        "possession": {
+          "for": 1.637966871611603,
+          "against": 0,
+          "net": 1.637966871611603,
+          "goal": 1
+        }
+      },
+      {
+        "job": {
+          "id": "train-casual-aaww",
+          "white": "aggressive",
+          "black": "aggressive",
+          "opponent": "casual",
+          "side": "white",
+          "kickoff": "white",
+          "seed": 1521698071
+        },
+        "beta": {
+          "for": 0.8946077397130692,
+          "against": 0,
+          "net": 0.8946077397130692,
+          "goal": 1
+        },
+        "geometry": {
+          "for": 0.8,
+          "against": 0,
+          "net": 0.8,
+          "goal": 1
+        },
+        "possession": {
+          "for": 0.8946077397130692,
+          "against": 0.9021922193015787,
+          "net": -0.007584479588509496,
+          "goal": 0
+        }
+      },
+      {
+        "job": {
+          "id": "train-casual-anbb",
+          "white": "aggressive",
+          "black": "neutral",
+          "opponent": "casual",
+          "side": "black",
+          "kickoff": "black",
+          "seed": 3750920424
+        },
+        "beta": {
+          "for": 0,
+          "against": 0,
+          "net": 0,
+          "goal": 0
+        },
+        "geometry": {
+          "for": 0,
+          "against": 0,
+          "net": 0,
+          "goal": 0
+        },
+        "possession": {
+          "for": 0,
+          "against": 0.1815,
+          "net": -0.1815,
+          "goal": 0
+        }
+      },
+      {
+        "job": {
+          "id": "train-casual-dawb",
+          "white": "defensive",
+          "black": "aggressive",
+          "opponent": "casual",
+          "side": "white",
+          "kickoff": "black",
+          "seed": 867459168
+        },
+        "beta": {
+          "for": 0.012037244588902162,
+          "against": 0.8,
+          "net": -0.7879627554110978,
+          "goal": -1
+        },
+        "geometry": {
+          "for": 0.012037244588902162,
+          "against": 0.8,
+          "net": -0.7879627554110978,
+          "goal": -1
+        },
+        "possession": {
+          "for": 0.012037244588902162,
+          "against": 0.8,
+          "net": -0.7879627554110978,
+          "goal": -1
+        }
+      },
+      {
+        "job": {
+          "id": "train-casual-adwb",
+          "white": "aggressive",
+          "black": "defensive",
+          "opponent": "casual",
+          "side": "white",
+          "kickoff": "black",
+          "seed": 156173518
+        },
+        "beta": {
+          "for": 0.8654591498760129,
+          "against": 0,
+          "net": 0.8654591498760129,
+          "goal": 1
+        },
+        "geometry": {
+          "for": 0.7553963764874356,
+          "against": 0.17414820791058733,
+          "net": 0.5812481685768482,
+          "goal": 0
+        },
+        "possession": {
+          "for": 0.7553963764874356,
+          "against": 0.17414820791058733,
+          "net": 0.5812481685768482,
+          "goal": 0
+        }
+      },
+      {
+        "job": {
+          "id": "train-casual-ndbw",
+          "white": "neutral",
+          "black": "defensive",
+          "opponent": "casual",
+          "side": "black",
+          "kickoff": "white",
+          "seed": 773980296
+        },
+        "beta": {
+          "for": 0,
+          "against": 0,
+          "net": 0,
+          "goal": 0
+        },
+        "geometry": {
+          "for": 0.8946077397130694,
+          "against": 0,
+          "net": 0.8946077397130694,
+          "goal": 1
+        },
+        "possession": {
+          "for": 0.8946077397130694,
+          "against": 0,
+          "net": 0.8946077397130694,
+          "goal": 1
+        }
+      },
+      {
+        "job": {
+          "id": "train-casual-naww",
+          "white": "neutral",
+          "black": "aggressive",
+          "opponent": "casual",
+          "side": "white",
+          "kickoff": "white",
+          "seed": 3866563245
+        },
+        "beta": {
+          "for": 1.3001404515675725,
+          "against": 0.07180716994043422,
+          "net": 1.2283332816271384,
+          "goal": 1
+        },
+        "geometry": {
+          "for": 0,
+          "against": 0,
+          "net": 0,
+          "goal": 0
+        },
+        "possession": {
+          "for": 0.9508134603289374,
+          "against": 0.25330716994043423,
+          "net": 0.6975062903885032,
+          "goal": 1
+        }
+      },
+      {
+        "job": {
+          "id": "train-casual-aawb",
+          "white": "aggressive",
+          "black": "aggressive",
+          "opponent": "casual",
+          "side": "white",
+          "kickoff": "black",
+          "seed": 2570053469
+        },
+        "beta": {
+          "for": 0,
+          "against": 0,
+          "net": 0,
+          "goal": 0
+        },
+        "geometry": {
+          "for": 0.8946077397130692,
+          "against": 0,
+          "net": 0.8946077397130692,
+          "goal": 1
+        },
+        "possession": {
+          "for": 0.8946077397130692,
+          "against": 0,
+          "net": 0.8946077397130692,
+          "goal": 1
+        }
+      },
+      {
+        "job": {
+          "id": "train-casual-daww",
+          "white": "defensive",
+          "black": "aggressive",
+          "opponent": "casual",
+          "side": "white",
+          "kickoff": "white",
+          "seed": 1916926247
+        },
+        "beta": {
+          "for": 0.49241303041594997,
+          "against": 0,
+          "net": 0.49241303041594997,
+          "goal": 1
+        },
+        "geometry": {
+          "for": 0.49241303041594997,
+          "against": 0,
+          "net": 0.49241303041594997,
+          "goal": 1
+        },
+        "possession": {
+          "for": 0.8946077397130692,
+          "against": 0,
+          "net": 0.8946077397130692,
+          "goal": 1
+        }
+      }
+    ]
+  },
+  "ranking": [
+    [
+      "possession",
+      0.4177633416583869
+    ],
+    [
+      "geometry",
+      0.3791999239938981
+    ],
+    [
+      "beta",
+      0.36889763723203883
+    ]
+  ]
+}

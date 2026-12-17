@@ -1,0 +1,194 @@
+{
+  "cost": {
+    "ratio": 0.09964761579888493,
+    "ci": [
+      0.09241146613945142,
+      0.10722366294846242
+    ]
+  },
+  "base": {
+    "shots": {
+      "Q": {
+        "n": 64,
+        "xg": 10.169694728365641,
+        "goals": 12
+      },
+      "R": {
+        "n": 6,
+        "xg": 0.43489087581172037,
+        "goals": 0
+      },
+      "B": {
+        "n": 21,
+        "xg": 3.15082615195086,
+        "goals": 3
+      }
+    },
+    "masked": 1,
+    "penalty": 0,
+    "knightNonPenalty": 0,
+    "oppRed": 1,
+    "red": 2,
+    "yellow": 2,
+    "ownFouls": 6,
+    "drawn": 3,
+    "keeperMissedTackleOnN": 0,
+    "denials": 0,
+    "otherDefenseMoves": 2646,
+    "knightTacklesEscaped": 2,
+    "knightTacklesLost": 4,
+    "knightFouled": 0,
+    "tailMs": {
+      "p95": 2031.1151000000536,
+      "p99": 3040.357100000023,
+      "max": 9097.766499999998
+    }
+  },
+  "candidate": {
+    "shots": {
+      "N": {
+        "n": 48,
+        "xg": 34.96445315151602,
+        "goals": 36
+      },
+      "penalty": {
+        "n": 12,
+        "xg": 9.6,
+        "goals": 11
+      },
+      "B": {
+        "n": 9,
+        "xg": 1.0240180145442301,
+        "goals": 4
+      },
+      "Q": {
+        "n": 8,
+        "xg": 0.5137268141375645,
+        "goals": 0
+      }
+    },
+    "masked": 16,
+    "penalty": 12,
+    "knightNonPenalty": 48,
+    "oppRed": 8,
+    "red": 3,
+    "yellow": 3,
+    "ownFouls": 7,
+    "drawn": 16,
+    "keeperMissedTackleOnN": 36,
+    "denials": 240,
+    "otherDefenseMoves": 1658,
+    "knightTacklesEscaped": 44,
+    "knightTacklesLost": 47,
+    "knightFouled": 15,
+    "tailMs": {
+      "p95": 451.7526000000071,
+      "p99": 762.0254999999961,
+      "max": 2148.5394000000088
+    }
+  },
+  "byColor": {
+    "black": {
+      "n": 54,
+      "mean": 0.18522583877000695,
+      "gainFor": 0.27970465321759086,
+      "concededChange": 0.09447881444758391
+    },
+    "white": {
+      "n": 54,
+      "mean": 0.25687252789731885,
+      "gainFor": 0.31930990648740154,
+      "concededChange": 0.062437378590082596
+    }
+  },
+  "byStart": {
+    "second": {
+      "n": 54,
+      "mean": 0.09523176447703371,
+      "gainFor": 0.24033220623967466,
+      "concededChange": 0.1451004417626409
+    },
+    "first": {
+      "n": 54,
+      "mean": 0.34686660219029214,
+      "gainFor": 0.3586823534653178,
+      "concededChange": 0.01181575127502561
+    }
+  },
+  "byFormation": {
+    "defensive/neutral": {
+      "n": 12,
+      "mean": -0.10019587461622,
+      "gainFor": 0.07051182158214113,
+      "concededChange": 0.17070769619836113
+    },
+    "aggressive/defensive": {
+      "n": 12,
+      "mean": 0.18103422824636672,
+      "gainFor": 0.45569456357705834,
+      "concededChange": 0.2746603353306916
+    },
+    "aggressive/neutral": {
+      "n": 12,
+      "mean": 0.4976999749536253,
+      "gainFor": 0.6069483850962873,
+      "concededChange": 0.109248410142662
+    },
+    "neutral/defensive": {
+      "n": 12,
+      "mean": 0.32154368272722433,
+      "gainFor": 0.4263997551093584,
+      "concededChange": 0.10485607238213401
+    },
+    "defensive/aggressive": {
+      "n": 12,
+      "mean": 0.5108001999981728,
+      "gainFor": 0.4509219363021529,
+      "concededChange": -0.059878263696019916
+    },
+    "aggressive/aggressive": {
+      "n": 12,
+      "mean": 0.125210931872085,
+      "gainFor": 0.11786094758055672,
+      "concededChange": -0.007349984291528347
+    },
+    "neutral/neutral": {
+      "n": 12,
+      "mean": 0.13820164309322677,
+      "gainFor": 0.20114562105444345,
+      "concededChange": 0.06294397796121662
+    },
+    "defensive/defensive": {
+      "n": 12,
+      "mean": 0.19252821740516413,
+      "gainFor": 0.09280090075191649,
+      "concededChange": -0.09972731665324763
+    },
+    "neutral/aggressive": {
+      "n": 12,
+      "mean": 0.12261964632332105,
+      "gainFor": 0.2732815876185508,
+      "concededChange": 0.15066194129522975
+    }
+  },
+  "byOwnFormation": {
+    "defensive": {
+      "n": 36,
+      "mean": 0.20104418092903897,
+      "gainFor": 0.2047448862120702,
+      "concededChange": 0.003700705283031188
+    },
+    "aggressive": {
+      "n": 36,
+      "mean": 0.26798171169069235,
+      "gainFor": 0.3935012987513008,
+      "concededChange": 0.1255195870606084
+    },
+    "neutral": {
+      "n": 36,
+      "mean": 0.19412165738125736,
+      "gainFor": 0.3002756545941175,
+      "concededChange": 0.10615399721286015
+    }
+  }
+}

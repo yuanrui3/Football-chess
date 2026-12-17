@@ -1,0 +1,677 @@
+{
+  "engineHash": "eb0ab0924c735871ac2186c6e1f0a1ddb450cdd49533413a795a0650c9a89901",
+  "recordHash": "2a8ea427e0588883d306d62141c59668ac60a1998633d9fbec5138b1add51024",
+  "reportHash": "6380d06cbacff4589e1b266e69d687039cba840305dbbf725966cedd487cf7fb",
+  "checks": {
+    "actions": 25926,
+    "keepers": 333,
+    "masks": 26,
+    "forfeits": 0,
+    "settled": 6,
+    "penalties": 12
+  },
+  "gate": {
+    "size": true,
+    "positiveLower": true,
+    "perOpponent": true,
+    "cost": true
+  },
+  "methods": {
+    "build": 298,
+    "continue": 2401,
+    "supply": 322,
+    "break": 133,
+    "stage": 63,
+    "native": 2244,
+    "shot": 86,
+    "counter": 701
+  },
+  "full": {
+    "n": 108,
+    "changed": 108,
+    "delta": {
+      "mean": 0.3145309129314935,
+      "ci": [
+        0.20601272630200318,
+        0.4229761571618691
+      ],
+      "better": 64,
+      "worse": 40,
+      "tied": 4,
+      "omitOne": [
+        0.30156221085492796,
+        0.3268780059592195
+      ]
+    },
+    "goals": {
+      "mean": 0.28703703703703703,
+      "ci": [
+        0.12037037037037036,
+        0.4444444444444444
+      ],
+      "better": 41,
+      "worse": 15,
+      "tied": 52,
+      "omitOne": [
+        0.27102803738317754,
+        0.308411214953271
+      ]
+    },
+    "noPenalty": {
+      "mean": 0.2256420240426045,
+      "ci": [
+        0.1278027368728565,
+        0.32850389613385117
+      ],
+      "better": 57,
+      "worse": 46,
+      "tied": 5,
+      "omitOne": [
+        0.2120001047894809,
+        0.2371583797909951
+      ]
+    },
+    "base": {
+      "xf": 18.956243707803626,
+      "xa": 7.453148845532174,
+      "shots": 118,
+      "against": 54,
+      "knight": 1,
+      "knightXG": 0.8946077397130694,
+      "nonPenaltyKnight": 0.8946077397130694,
+      "penFor": 0,
+      "penAgainst": 0,
+      "ms": 7077769.744500001,
+      "decisions": 6511,
+      "over4s": 18,
+      "actions": 12963,
+      "possessions": 6772,
+      "launches": 0,
+      "goals": 25,
+      "allowed": 9,
+      "gd": 16,
+      "net": 11.503094862271452,
+      "noPenalty": 11.503094862271452,
+      "win": 21,
+      "draw": 80,
+      "loss": 7,
+      "meanXG": 0.10651013761362454,
+      "timePerDecision": 1087.0480332514207
+    },
+    "candidate": {
+      "xf": 56.019614964523726,
+      "xa": 10.547181505651004,
+      "shots": 87,
+      "against": 74,
+      "knight": 72,
+      "knightXG": 55.07907720453701,
+      "nonPenaltyKnight": 45.47907720453701,
+      "penFor": 9.6,
+      "penAgainst": 0,
+      "ms": 726559.2090999992,
+      "decisions": 6248,
+      "over4s": 0,
+      "actions": 12963,
+      "possessions": 5219,
+      "launches": 133,
+      "goals": 57,
+      "allowed": 10,
+      "gd": 47,
+      "net": 45.47243345887274,
+      "noPenalty": 35.87243345887274,
+      "win": 42,
+      "draw": 63,
+      "loss": 3,
+      "meanXG": 0.421041050545118,
+      "timePerDecision": 116.28668519526235
+    },
+    "matchTimeRatio": 0.10265369393580434,
+    "decisionRatio": 0.1069747441126796
+  },
+  "opponents": {
+    "casual": {
+      "n": 36,
+      "changed": 36,
+      "delta": {
+        "mean": 0.35909821981908013,
+        "ci": [
+          0.1463608236004003,
+          0.573630895673661
+        ],
+        "better": 24,
+        "worse": 12,
+        "tied": 0,
+        "omitOne": [
+          0.3212059579817159,
+          0.3981183987006308
+        ]
+      },
+      "goals": {
+        "mean": 0.2222222222222222,
+        "ci": [
+          -0.1111111111111111,
+          0.5555555555555556
+        ],
+        "better": 15,
+        "worse": 9,
+        "tied": 12,
+        "omitOne": [
+          0.17142857142857143,
+          0.2857142857142857
+        ]
+      },
+      "noPenalty": {
+        "mean": 0.20354266426352455,
+        "ci": [
+          -0.0021085204400092352,
+          0.41566632082160004
+        ],
+        "better": 19,
+        "worse": 17,
+        "tied": 0,
+        "omitOne": [
+          0.16120595798171589,
+          0.23811839870063076
+        ]
+      },
+      "base": {
+        "xf": 10.363141642112103,
+        "xa": 1.2744388779188636,
+        "shots": 71,
+        "against": 8,
+        "knight": 1,
+        "knightXG": 0.8946077397130694,
+        "nonPenaltyKnight": 0.8946077397130694,
+        "penFor": 0,
+        "penAgainst": 0,
+        "ms": 2310265.4300000025,
+        "decisions": 2209,
+        "over4s": 3,
+        "actions": 4321,
+        "possessions": 2337,
+        "launches": 0,
+        "goals": 16,
+        "allowed": 2,
+        "gd": 14,
+        "net": 9.088702764193242,
+        "noPenalty": 9.088702764193242,
+        "win": 14,
+        "draw": 20,
+        "loss": 2,
+        "meanXG": 0.2524639656720345,
+        "timePerDecision": 1045.842204617475
+      },
+      "candidate": {
+        "xf": 23.761799821347726,
+        "xa": 1.7455611436675942,
+        "shots": 33,
+        "against": 8,
+        "knight": 29,
+        "knightXG": 23.46979171453803,
+        "nonPenaltyKnight": 17.869791714538028,
+        "penFor": 5.6,
+        "penAgainst": 0,
+        "ms": 218378.24399999925,
+        "decisions": 2111,
+        "over4s": 0,
+        "actions": 4320,
+        "possessions": 1665,
+        "launches": 62,
+        "goals": 23,
+        "allowed": 1,
+        "gd": 22,
+        "net": 22.016238677680125,
+        "noPenalty": 16.416238677680123,
+        "win": 18,
+        "draw": 17,
+        "loss": 1,
+        "meanXG": 0.6115621854911146,
+        "timePerDecision": 103.44777072477463
+      },
+      "matchTimeRatio": 0.0945251749709119,
+      "decisionRatio": 0.09891336405056579
+    },
+    "fast": {
+      "n": 36,
+      "changed": 36,
+      "delta": {
+        "mean": 0.2936621653039984,
+        "ci": [
+          0.13217004847987135,
+          0.45884457117788835
+        ],
+        "better": 20,
+        "worse": 15,
+        "tied": 1,
+        "omitOne": [
+          0.2637869475547007,
+          0.315921465666339
+        ]
+      },
+      "goals": {
+        "mean": 0.3611111111111111,
+        "ci": [
+          0.1388888888888889,
+          0.5833333333333334
+        ],
+        "better": 13,
+        "worse": 2,
+        "tied": 21,
+        "omitOne": [
+          0.3142857142857143,
+          0.4
+        ]
+      },
+      "noPenalty": {
+        "mean": 0.24921772085955396,
+        "ci": [
+          0.09761073974485181,
+          0.4068290410895441
+        ],
+        "better": 19,
+        "worse": 16,
+        "tied": 1,
+        "omitOne": [
+          0.218072661840415,
+          0.2702071799520533
+        ]
+      },
+      "base": {
+        "xf": 5.375201276252495,
+        "xa": 3.5914307423644973,
+        "shots": 27,
+        "against": 27,
+        "knight": 0,
+        "knightXG": 0,
+        "nonPenaltyKnight": 0,
+        "penFor": 0,
+        "penAgainst": 0,
+        "ms": 2397735.0447,
+        "decisions": 2145,
+        "over4s": 9,
+        "actions": 4321,
+        "possessions": 2235,
+        "launches": 0,
+        "goals": 4,
+        "allowed": 4,
+        "gd": 0,
+        "net": 1.7837705338879968,
+        "noPenalty": 1.7837705338879968,
+        "win": 3,
+        "draw": 30,
+        "loss": 3,
+        "meanXG": 0.0495491814968888,
+        "timePerDecision": 1117.8251956643358
+      },
+      "candidate": {
+        "xf": 16.101507498579487,
+        "xa": 3.7458990137475414,
+        "shots": 27,
+        "against": 30,
+        "knight": 20,
+        "knightXG": 15.7111688837997,
+        "nonPenaltyKnight": 14.111168883799696,
+        "penFor": 1.6,
+        "penAgainst": 0,
+        "ms": 227443.68070000072,
+        "decisions": 2048,
+        "over4s": 0,
+        "actions": 4321,
+        "possessions": 1752,
+        "launches": 33,
+        "goals": 17,
+        "allowed": 4,
+        "gd": 13,
+        "net": 12.35560848483194,
+        "noPenalty": 10.75560848483194,
+        "win": 13,
+        "draw": 22,
+        "loss": 1,
+        "meanXG": 0.3432113468008872,
+        "timePerDecision": 111.05648471679723
+      },
+      "matchTimeRatio": 0.09485772049866253,
+      "decisionRatio": 0.09935049339337457
+    },
+    "tactical": {
+      "n": 36,
+      "changed": 36,
+      "delta": {
+        "mean": 0.2908323536714018,
+        "ci": [
+          0.12341239131489218,
+          0.4677173133489624
+        ],
+        "better": 20,
+        "worse": 13,
+        "tied": 3,
+        "omitOne": [
+          0.25050807705847034,
+          0.31513613547284264
+        ]
+      },
+      "goals": {
+        "mean": 0.2777777777777778,
+        "ci": [
+          0.027777777777777776,
+          0.5277777777777778
+        ],
+        "better": 13,
+        "worse": 4,
+        "tied": 19,
+        "omitOne": [
+          0.22857142857142856,
+          0.34285714285714286
+        ]
+      },
+      "noPenalty": {
+        "mean": 0.2241656870047351,
+        "ci": [
+          0.07628111062193388,
+          0.3811478948516442
+        ],
+        "better": 19,
+        "worse": 13,
+        "tied": 4,
+        "omitOne": [
+          0.1970281881466772,
+          0.246564706901414
+        ]
+      },
+      "base": {
+        "xf": 3.2179007894390286,
+        "xa": 2.5872792252488135,
+        "shots": 20,
+        "against": 19,
+        "knight": 0,
+        "knightXG": 0,
+        "nonPenaltyKnight": 0,
+        "penFor": 0,
+        "penAgainst": 0,
+        "ms": 2369769.269800001,
+        "decisions": 2157,
+        "over4s": 6,
+        "actions": 4321,
+        "possessions": 2200,
+        "launches": 0,
+        "goals": 5,
+        "allowed": 3,
+        "gd": 2,
+        "net": 0.6306215641902151,
+        "noPenalty": 0.6306215641902151,
+        "win": 4,
+        "draw": 30,
+        "loss": 2,
+        "meanXG": 0.01751726567195042,
+        "timePerDecision": 1098.6412933704223
+      },
+      "candidate": {
+        "xf": 16.15630764459655,
+        "xa": 5.055721348235868,
+        "shots": 27,
+        "against": 36,
+        "knight": 23,
+        "knightXG": 15.898116606199306,
+        "nonPenaltyKnight": 13.498116606199304,
+        "penFor": 2.4000000000000004,
+        "penAgainst": 0,
+        "ms": 280737.2843999994,
+        "decisions": 2089,
+        "over4s": 0,
+        "actions": 4322,
+        "possessions": 1802,
+        "launches": 38,
+        "goals": 17,
+        "allowed": 5,
+        "gd": 12,
+        "net": 11.100586296360673,
+        "noPenalty": 8.700586296360676,
+        "win": 11,
+        "draw": 24,
+        "loss": 1,
+        "meanXG": 0.30834961934335203,
+        "timePerDecision": 134.38836017233098
+      },
+      "matchTimeRatio": 0.1184660835878307,
+      "decisionRatio": 0.12232232757249918
+    }
+  },
+  "kickoff": {
+    "first": {
+      "n": 54,
+      "changed": 54,
+      "delta": {
+        "mean": 0.3778033351518935,
+        "ci": [
+          0.23642892436802826,
+          0.5209249595510134
+        ],
+        "better": 34,
+        "worse": 17,
+        "tied": 3,
+        "omitOne": [
+          0.3562437842716937,
+          0.39481381129037213
+        ]
+      },
+      "goals": {
+        "mean": 0.2222222222222222,
+        "ci": [
+          0,
+          0.4444444444444444
+        ],
+        "better": 17,
+        "worse": 7,
+        "tied": 30,
+        "omitOne": [
+          0.18867924528301888,
+          0.2641509433962264
+        ]
+      },
+      "noPenalty": {
+        "mean": 0.24447000181856027,
+        "ci": [
+          0.11205742782344366,
+          0.381825543264863
+        ],
+        "better": 28,
+        "worse": 22,
+        "tied": 4,
+        "omitOne": [
+          0.22381293040892142,
+          0.2624570105939992
+        ]
+      },
+      "base": {
+        "xf": 9.825903060997678,
+        "xa": 3.1965971867941216,
+        "shots": 64,
+        "against": 24,
+        "knight": 0,
+        "knightXG": 0,
+        "nonPenaltyKnight": 0,
+        "penFor": 0,
+        "penAgainst": 0,
+        "ms": 3857002.853500001,
+        "decisions": 3552,
+        "over4s": 12,
+        "actions": 6481,
+        "possessions": 4428,
+        "launches": 0,
+        "goals": 17,
+        "allowed": 4,
+        "gd": 13,
+        "net": 6.629305874203557,
+        "noPenalty": 6.629305874203557,
+        "win": 14,
+        "draw": 37,
+        "loss": 3,
+        "meanXG": 0.12276492359636217,
+        "timePerDecision": 1085.8679204673426
+      },
+      "candidate": {
+        "xf": 31.324482296657084,
+        "xa": 4.293796324251268,
+        "shots": 50,
+        "against": 28,
+        "knight": 40,
+        "knightXG": 30.624194003330008,
+        "nonPenaltyKnight": 23.424194003330005,
+        "penFor": 7.199999999999999,
+        "penAgainst": 0,
+        "ms": 313102.7525999992,
+        "decisions": 3458,
+        "over4s": 0,
+        "actions": 6482,
+        "possessions": 3547,
+        "launches": 72,
+        "goals": 29,
+        "allowed": 4,
+        "gd": 25,
+        "net": 27.030685972405813,
+        "noPenalty": 19.830685972405806,
+        "win": 21,
+        "draw": 33,
+        "loss": 0,
+        "meanXG": 0.5005682587482558,
+        "timePerDecision": 90.54446286871
+      },
+      "matchTimeRatio": 0.08117773423887334,
+      "decisionRatio": 0.0833844164304448
+    },
+    "second": {
+      "n": 54,
+      "changed": 54,
+      "delta": {
+        "mean": 0.2512584907110933,
+        "ci": [
+          0.09158946876439987,
+          0.4111407715219724
+        ],
+        "better": 30,
+        "worse": 23,
+        "tied": 1,
+        "omitOne": [
+          0.2238825747787742,
+          0.27499182149875906
+        ]
+      },
+      "goals": {
+        "mean": 0.35185185185185186,
+        "ci": [
+          0.12962962962962962,
+          0.5740740740740741
+        ],
+        "better": 24,
+        "worse": 8,
+        "tied": 22,
+        "omitOne": [
+          0.32075471698113206,
+          0.39622641509433965
+        ]
+      },
+      "noPenalty": {
+        "mean": 0.2068140462666488,
+        "ci": [
+          0.06074328042571714,
+          0.3555181489792978
+        ],
+        "better": 29,
+        "worse": 24,
+        "tied": 1,
+        "omitOne": [
+          0.17891756819381524,
+          0.22970880263083449
+        ]
+      },
+      "base": {
+        "xf": 9.130340646805948,
+        "xa": 4.256551658738053,
+        "shots": 54,
+        "against": 30,
+        "knight": 1,
+        "knightXG": 0.8946077397130694,
+        "nonPenaltyKnight": 0.8946077397130694,
+        "penFor": 0,
+        "penAgainst": 0,
+        "ms": 3220766.891000004,
+        "decisions": 2959,
+        "over4s": 6,
+        "actions": 6482,
+        "possessions": 2344,
+        "launches": 0,
+        "goals": 8,
+        "allowed": 5,
+        "gd": 3,
+        "net": 4.873788988067894,
+        "noPenalty": 4.873788988067894,
+        "win": 7,
+        "draw": 43,
+        "loss": 4,
+        "meanXG": 0.09025535163088694,
+        "timePerDecision": 1088.464647178102
+      },
+      "candidate": {
+        "xf": 24.695132667866677,
+        "xa": 6.253385181399737,
+        "shots": 37,
+        "against": 46,
+        "knight": 32,
+        "knightXG": 24.45488320120703,
+        "nonPenaltyKnight": 22.054883201207026,
+        "penFor": 2.4000000000000004,
+        "penAgainst": 0,
+        "ms": 413456.45650000015,
+        "decisions": 2790,
+        "over4s": 0,
+        "actions": 6481,
+        "possessions": 1672,
+        "launches": 61,
+        "goals": 28,
+        "allowed": 6,
+        "gd": 22,
+        "net": 18.44174748646693,
+        "noPenalty": 16.04174748646693,
+        "win": 21,
+        "draw": 30,
+        "loss": 3,
+        "meanXG": 0.3415138423419802,
+        "timePerDecision": 148.19227831541224
+      },
+      "matchTimeRatio": 0.12837205252430658,
+      "decisionRatio": 0.13614799405714093
+    }
+  },
+  "timing": {
+    "overall": {
+      "n": 307,
+      "native": 1068.2067013029305,
+      "challenge": 99.0055074918562,
+      "ratio": 0.09268384795854173,
+      "cpuRatio": 0.09219342114010917
+    },
+    "byPhase": {
+      "kick": {
+        "n": 103,
+        "native": 1060.4495815533985,
+        "challenge": 35.580795145629594,
+        "ratio": 0.03355255710838143,
+        "cpuRatio": 0.03421093767446015
+      },
+      "attackMove": {
+        "n": 103,
+        "native": 1048.6770213592235,
+        "challenge": 84.91705339805843,
+        "ratio": 0.0809754115599813,
+        "cpuRatio": 0.0816528183247249
+      },
+      "defendMove": {
+        "n": 101,
+        "native": 1096.0338336633672,
+        "challenge": 178.05358811881175,
+        "ratio": 0.16245263845887684,
+        "cpuRatio": 0.1587534193044158
+      }
+    }
+  }
+}

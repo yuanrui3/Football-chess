@@ -1,0 +1,7 @@
+{
+  "primary": "One frozen challenger against full 1400-node stock as focal, paired on 108 independent fresh games in test, common initial chance seed and controller schedules indexed by action and team. Include every pair. No outcome stopping. Do not open test records before lock.",
+  "opponents": "Stock Tactical 1400, Tactical Fast 350 and Casual with stock keeper. Three formations on each side, both kickoff sides and focal colors per opponent. Fouls on. 120 actions plus pending keeper. 600 seconds less five per action.",
+  "score": "Mean matched change in post-keeper net xG per match, 95% percentile interval over 20000 resamples of whole pairs within opponent. Report goals and penalties and individual opponents. Primary outcome includes penalties.",
+  "budget": "Full native policy uses 1400 nodes max depth eight. Account for generation, evaluation and planning as elapsed decision time on same host. Compare on a fixed panel of public positions interleaved on same worker to avoid load bias plus in-game times. Do not equate geometric projections and search expansions. No hidden seeds.",
+  "screen": "Advance at >=+0.030 net xG, lower bound >0, positive means against all three opponents, matched decision time <=105% of native. Replicate separately before any deployment. No production changes."
+}

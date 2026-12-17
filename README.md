@@ -1,5 +1,7 @@
 # Football Chess — eleven a side
 
+**[Possession research bot and paired evaluation](docs/possession-search-2026-12-17/)** · This branch contains a local playing preview, the frozen controller, and reproducible results across 216 matched pairs. The shipped game is unchanged.
+
 This checkout uses the complete **Sites web beta 76** as its starting point, plus shared Android/iOS packaging and mobile presentation changes on the `mobile/capacitor` branch. The imported Sites source commit is `6a2105cf22b21c7d4d9fa7263c82ac230fbccf42`; the earlier GitHub `main` branch is not the source of this beta. Web beta 76 and the native app's initial version 1.0 are separate version numbers.
 
 Current engine: **rules version 22** and **shooting model 19**.

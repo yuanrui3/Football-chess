@@ -1,0 +1,8 @@
+{
+  "name": "Possession",
+  "planner": "possession",
+  "native": "fast",
+  "train": "144 separate training and validation games. Ridge regularization 20, horizon 20 actions. Development ranked equal weight for the 24 Fast and 18 Casual match outcomes. The held-out bot uses the same 350-node fallback against every opponent.",
+  "budget": "Generate conditional attacks and up to five promising setups evaluated against two defender predictions. Reuse planned steps only while the actual public position matches. No API or outcome feedback. Game keeper is unchanged.",
+  "decision": "Highest development score. No more selection on the primary or the extra stress tests. No deployment."
+}

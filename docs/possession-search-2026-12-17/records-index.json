@@ -1,0 +1,22 @@
+{
+  "count": 882,
+  "records": "374469c8874173cf2646800e7ff550e60ba830e6f2f24a45202cb3334ca61ad0",
+  "archive": "42dd61e52d47e1c95c5e5afbfb2cf51b33fea1276157429e5993aa3fdc18af23",
+  "bytes": 2863518,
+  "folders": {
+    "reference": 108,
+    "challenger": 108,
+    "timing": 108,
+    "learn": 144,
+    "dev/alpha-fast": 36,
+    "dev/beta-casual": 18,
+    "dev/beta-fast": 24,
+    "dev/geometry-casual": 18,
+    "dev/geometry-fast": 24,
+    "dev/possession-casual": 18,
+    "dev/possession-fast": 24,
+    "rep-challenge": 108,
+    "ablation": 72,
+    "fallback": 72
+  }
+}
